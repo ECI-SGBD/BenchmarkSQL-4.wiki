@@ -26,6 +26,7 @@ These instructions should be for generic process, and not something customized f
 
 In you want, you can create a new entry in the wiki describing the customized process you did, and the obtained results in a given infrastructure.
 Describing all of this, gives the opportunity to others tune forward your RDBMS.
+For example, you can list the elements to take into account to tune, including disk configuration, memory adjustment or processor usage.
 
 # Testing in IDE
 
