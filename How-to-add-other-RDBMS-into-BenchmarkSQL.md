@@ -1,9 +1,23 @@
-In order to add a new database, you should follow the steps described at:
+These are the instructions to add a new RDBMS as part of BenchmarkSQL.
 
-[`HOW-TO-ADD-RDBMS.md`](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/master/HOW-TO-ADD-RDBMS.md)
+# `run` directory
 
-You should create a directory under `run`, and copy the files from other database.
-Postgres could be a good example.
+You should create a new directory for the RDBMS under `run` directory.
+You can copy the files from Postgres and modify them according to your database.
+
+# Files under run directory
+
+You should have a generic properties file to connect to your RDMBS.
+This should not have any specific name (server name, username, database name), in order to be easily adapted to any other environment.
+You should adapt all the sql files, for the generic syntax; however, you should not include specific tunning.
+Probably, the SQL files from Postgres will work from the beginning in any other RDBMS, as this is SQL-92; however, make sure they work in your RDBMS before commiting.
+
+# `lib` directory
+
+You should include the JDBC driver in this directory.
+Also, you can include the driver in the `pom.xml` file for Maven.
+
+# Testing in IDE
 
 Also, you can test the scripts in your Java IDE. These are Eclipse examples (For running Db2 in Windows):
 
