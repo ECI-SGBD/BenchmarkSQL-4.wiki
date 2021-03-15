@@ -5,7 +5,7 @@ These are the instructions to add a new RDBMS as part of BenchmarkSQL.
 You should create a new directory for the RDBMS under `run` directory.
 You can copy the files from Postgres and modify them according to your database.
 
-# Files under run directory
+# Files under `run` directory
 
 You should have a generic properties file to connect to your RDMBS.
 This should not have any specific name (server name, username, database name), in order to be easily adapted to any other environment.
