@@ -1,6 +1,6 @@
 In order to add a new database, you should follow the steps described at:
 
-[`HOW-TO-ADD-RDBMS.md`](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/8ef598c4de70bf0309a3834d7ba6b23de33d852e/HOW-TO-ADD-RDBMS.md)
+[`HOW-TO-ADD-RDBMS.md`](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/master/HOW-TO-ADD-RDBMS.md)
 
 You should create a directory under `run`, and copy the files from other database.
 Postgres could be a good example.
