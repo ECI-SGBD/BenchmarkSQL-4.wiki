@@ -17,21 +17,31 @@ Probably, the SQL files from Postgres will work from the beginning in any other 
 You should include the JDBC driver in this directory.
 Also, you can include the driver in the `pom.xml` file for Maven.
 
+# Instructions file
+
+In the root directory, you should include a text file (in Markdown format) describing the process to run BenchmarkSQL with your RDBMS.
+These instructions should be for generic process, and not something customized for a specific environment.
+
+# Wiki
+
+In you want, you can create a new entry in the wiki describing the customized process you did, and the obtained results in a given infrastructure.
+Describing all of this, gives the opportunity to others tune forward your RDBMS.
+
 # Testing in IDE
 
 Also, you can test the scripts in your Java IDE. These are Eclipse examples (For running Db2 in Windows):
 
 * Create tables.
 
-![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/8ef598c4de70bf0309a3834d7ba6b23de33d852e/docs/runSQL-1.PNG)
-![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/8ef598c4de70bf0309a3834d7ba6b23de33d852e/docs/runSQL-2.PNG)
+![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/master/docs/runSQL-1.PNG)
+![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/master/docs/runSQL-2.PNG)
 
 * Generate or load data.
 
-![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/8ef598c4de70bf0309a3834d7ba6b23de33d852e/docs/runLoader-1.PNG)
-![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/8ef598c4de70bf0309a3834d7ba6b23de33d852e/docs/runLoader-2.PNG)
+![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/master/docs/runLoader-1.PNG)
+![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/master/docs/runLoader-2.PNG)
 
 * Run benchmark.
 
-![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/8ef598c4de70bf0309a3834d7ba6b23de33d852e/docs/runBenchmark-1.PNG)
-![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/8ef598c4de70bf0309a3834d7ba6b23de33d852e/docs/runBenchmark-2.PNG)
+![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/master/docs/runBenchmark-1.PNG)
+![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/master/docs/runBenchmark-2.PNG)
