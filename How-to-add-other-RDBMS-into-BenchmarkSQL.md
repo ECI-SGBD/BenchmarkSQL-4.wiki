@@ -30,19 +30,62 @@ For example, you can list the elements to take into account to tune, including d
 
 # Testing in IDE
 
-Also, you can test the scripts in your Java IDE. These are Eclipse examples (For running Db2 in Windows):
+Also, you can test the scripts in your Java IDE.
+These are Eclipse examples, for running Db2 in Windows.
+For your specific RDBMS you will replace db2 with appropriate name:
 
 * Create tables.
 
+Put a name like:
+
+    1-runSQL-CreatTables
+
+You use this class:
+
+    com.github.benchmarksql.ExecJDBC
+
 ![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/master/docs/runSQL-1.PNG)
+
+And these properties:
+
+    numWarehouses 1
+
+    -Dprop=run/db2/db2.properties -DcommandFile=run/db2/sqlTableCreates.sql
+
 ![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/master/docs/runSQL-2.PNG)
 
 * Generate or load data.
 
+Put a name like:
+
+    2-runLoader
+
+You will use this class:
+
+    com.github.benchmarksql.LoadData
+
 ![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/master/docs/runLoader-1.PNG)
+
+With these properties:
+
+    -Dprop=run/db2/db2.properties
+
 ![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/master/docs/runLoader-2.PNG)
 
 * Run benchmark.
 
+Use a name like:
+
+    3-RunBenchmark
+
+This uses this class:
+
+    com.github.benchmarksql.jtpcc.jTPCC
+
 ![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/master/docs/runBenchmark-1.PNG)
+
+With these properties:
+
+    -Dprop=run/db2/db2.properties
+
 ![](https://github.com/ECI-SGBD/BenchmarkSQL-4/blob/master/docs/runBenchmark-2.PNG)
