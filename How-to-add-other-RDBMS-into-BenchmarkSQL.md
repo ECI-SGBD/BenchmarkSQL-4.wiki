@@ -9,6 +9,15 @@ You can copy the files from Postgres and modify them according to your database.
 
 You should have a generic properties file to connect to your RDMBS.
 This should not have any specific name (server name, username, database name), in order to be easily adapted to any other environment.
+The properties file should have the following key/values:
+
+* driver
+* conn
+* user
+* password
+
+The database should accept transactions, because the applications sets autocommit to false.
+
 You should adapt all the sql files, for the generic syntax; however, you should not include specific tunning.
 Probably, the SQL files from Postgres will work from the beginning in any other RDBMS, as this is SQL-92; however, make sure they work in your RDBMS before commiting.
 
