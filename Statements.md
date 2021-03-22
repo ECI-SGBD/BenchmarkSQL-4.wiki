@@ -57,6 +57,8 @@ VALUES
 
 These are the statement run during a benchmark.
 
+## deliveryTransaction
+
 ```
 SELECT
  no_o_id
@@ -64,6 +66,11 @@ FROM benchmarksql.new_order
 WHERE no_d_id = ?
 AND no_w_id = ?
 ORDER BY no_o_id ASC;
+
+DELETE FROM benchmarksql.new_order 
+WHERE no_d_id = ? 
+ AND no_w_id = ? 
+ AND no_o_id = ? "
 
 SELECT
  o_c_id
@@ -79,6 +86,13 @@ WHERE o_id = ?
  AND o_d_id = ?
  AND o_w_id = ?
 
+UPDATE benchmarksql.order_line 
+SET 
+ ol_delivery_d = ? 
+WHERE ol_o_id = ? 
+ AND ol_d_id = ? 
+ AND ol_w_id = ? 
+
 SELECT
  SUM(ol_amount) AS ol_total
 FROM benchmarksql.order_line
@@ -93,7 +107,11 @@ SET
 WHERE c_id = ?
  AND c_d_id = ?
  AND c_w_id = ?
+```
 
+## orderStatusTransaction
+
+```
 SELECT
  count(*) AS namecnt
 FROM benchmarksql.customer
@@ -152,7 +170,11 @@ FROM benchmarksql.order_line
 WHERE ol_o_id = ?
  AND ol_d_id =?
  AND ol_w_id = ?
+```
 
+## newOrderTransaction
+
+```
 SELECT
  c_discount,
  c_last,
@@ -173,9 +195,9 @@ WHERE d_id = ?
 FOR UPDATE
 
 INSERT INTO benchmarksql.NEW_ORDER
-(no_o_id, no_d_id, no_w_id) 
-VALUES
-( ?, ?, ?)
+ (no_o_id, no_d_id, no_w_id) 
+ VALUES
+ ( ?, ?, ?)
 
 UPDATE benchmarksql.district
 SET
@@ -184,9 +206,9 @@ WHERE d_id = ?
  AND d_w_id = ?
 
 INSERT INTO benchmarksql.OORDER
-(o_id, o_d_id, o_w_id, o_c_id, o_entry_d, o_ol_cnt, o_all_local)
-VALUES
-(?, ?, ?, ?, ?, ?, ?)
+ (o_id, o_d_id, o_w_id, o_c_id, o_entry_d, o_ol_cnt, o_all_local)
+ VALUES
+ (?, ?, ?, ?, ?, ?, ?)
 
 SELECT
  i_price,
@@ -222,10 +244,14 @@ WHERE s_i_id = ?
  AND s_w_id = ?
 
 INSERT INTO benchmarksql.order_line
-(ol_o_id, ol_d_id, ol_w_id, ol_number, ol_i_id, ol_supply_w_id, ol_quantity, ol_amount, ol_dist_info)
-VALUES
-(?,?,?,?,?,?,?,?,?)
+ (ol_o_id, ol_d_id, ol_w_id, ol_number, ol_i_id, ol_supply_w_id, ol_quantity, ol_amount, ol_dist_info)
+ VALUES
+ (?,?,?,?,?,?,?,?,?)
+```
 
+## stockLevelTransaction
+
+```
 SELECT
  d_next_o_id
 FROM benchmarksql.district
@@ -242,7 +268,11 @@ WHERE ol_w_id = ?
  AND s_w_id = ?
  AND s_i_id = ol_i_id
  AND s_quantity < ?
+```
 
+## paymentTransaction
+
+```
 UPDATE benchmarksql.warehouse
 SET
  w_ytd = w_ytd + ?  
@@ -353,4 +383,3 @@ INSERT INTO benchmarksql.history
 VALUES
 (?,?,?,?,?,?,?,?)
 ```
-
