@@ -2,7 +2,7 @@
 
 To run a benchmark in Postgres from Linux / MacOS, using the default configuration:
 
-    mvn ; cd target/run/postgres ; ./runBenchmark postgres.properties ; cd ../../.. ; cat target/run/postgres/benchmark.log
+    mvn ; cd target/run ; ./runBenchmark postgres/postgres.properties ; cd ../.. ; cat target/run/benchmark.log
 
 # Db2
 
@@ -10,8 +10,8 @@ To run a benchmark in Db2 form Windows, using the default configuration:
 
 ```
 mvn
-cd target\run\db2
-runBenchmark db2.properties
-cd ..\..\..
-notepad target\run\db2\benchmark.log
+cd target\run
+runBenchmark db2\db2.properties
+cd ..\..
+notepad target\run\benchmark.log
 ```
