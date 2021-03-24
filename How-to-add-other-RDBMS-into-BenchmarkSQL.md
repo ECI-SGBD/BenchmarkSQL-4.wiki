@@ -3,9 +3,11 @@ These are the instructions to add a new RDBMS as part of BenchmarkSQL.
 # `run` directory
 
 You should create a new directory for the RDBMS under `run` directory.
-You can copy the files from Postgres and modify them according to your database.
+You can copy the files from myRDBMS and modify them according to your database.
 
 # Files under `run` directory
+
+## Properties file
 
 You should have a generic properties file to connect to your RDMBS.
 This should not have any specific name (server name, username, database name), in order to be easily adapted to any other environment.
@@ -16,19 +18,21 @@ The properties file should have the following key/values:
 * user
 * password
 
-The database should accept transactions, because the applications sets autocommit to false.
+The database should accept transactions, because BenchmarkSQL sets autocommit to false.
+
+## SQL files
 
 You should adapt all the sql files, for the generic syntax; however, you should not include specific tunning.
-Probably, the SQL files from Postgres will work from the beginning in any other RDBMS, as this is SQL-92; however, make sure they work in your RDBMS before commiting.
+The SQL files from myRDBMS will work from the beginning in any other RDBMS, as this is SQL-92.
 
-# `lib` directory
+# Maven pom.xml
 
-You should include the JDBC driver in this directory.
-Also, you can include the driver in the `pom.xml` file for Maven.
+You could include the driver in the `pom.xml` file for Maven, if the driver is available from Maven Central repository.
+Otherwise, you should include it in the `lib` directory.
 
 # Instructions file
 
-In the root directory, you should include a text file (in Markdown format) describing the process to run BenchmarkSQL with your RDBMS.
+In the `docs` directory, you should include a text file (in Markdown format) describing the process to run BenchmarkSQL with your RDBMS.
 These instructions should be for generic process, and not something customized for a specific environment.
 
 # Wiki
