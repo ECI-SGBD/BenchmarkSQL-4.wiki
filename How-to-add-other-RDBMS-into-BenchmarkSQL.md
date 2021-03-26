@@ -20,6 +20,34 @@ The properties file should have the following key/values:
 
 The database should accept transactions, because BenchmarkSQL sets autocommit to false.
 
+### Optional properties
+
+These are other properties
+
+* terminator - (Optional) This is the statement terminator, when a different to semi-colon is used.
+* schema - (Optional) Name of the schema.
+Could be empty for database that do not support schemas.
+If not specified, "benchmarksql" is used.
+
+### Other properties
+
+* warehouses - Quantity of warehouse.
+* terminals - Quantity of terminals per warehouse.
+* runTxnsPerTerminal - Quantity of transactions per terminal.
+When the benchmark is for quantity, not time.
+* runMins - Quantity of minutes of execution.
+When the benchmark is for x minutes, no quantity of transactions.
+* limitTxnsPerMin - Number of total transactions per minute.
+
+The following five values must add up to 100.
+The default percentages of 45, 43, 4, 4 & 4 match the TPC-C spec.
+
+* newOrderWeight - Percentage of transactions to be for new orders.
+* paymentWeight - Percentage of transactions to be for payment.
+* orderStatusWeight - Percentage of transactions to query the status of the order.
+* deliveryWeight - Percentage of transactions for delivery.
+* stockLevelWeight - Percentage of transactions to query the stock level.
+
 ## SQL files
 
 You should adapt all the sql files, for the generic syntax; however, you should not include specific tunning.
