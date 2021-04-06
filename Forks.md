@@ -5,10 +5,7 @@ There are other forks that have not been included here:
  * MySQL
    * https://github.com/waterguo/benchmarksql
    * https://github.com/jackysp/benchmarksql
- * Vitess https://github.com/dengquan/benchmarksql/
+   * Vitess https://github.com/dengquan/benchmarksql/
+   * TiDB https://github.com/pingcap/benchmarksql
  * Microsoft SQL Server with T-SQL https://github.com/wieck/benchmarksql
  * Informix https://github.com/bigsql/benchmarksql
-
-Others:
-
- * https://github.com/pingcap/benchmarksql
