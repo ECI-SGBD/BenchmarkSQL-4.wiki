@@ -56,3 +56,18 @@ Other repositories:
 * @ww-it https://github.com/ww-it/benchmarksql
 * @YunWorkshop https://github.com/YunWorkshop/supporting-SLA-test-BenchmarkSQL
   * @yundaG yundaG / supporting-SLA-test-BenchmarkSQL
+* @CryptDB https://github.com/CryptDB/cryptdb/tree/master/eval/BenchmarkSQL-2.3.3
+* @petergeoghegan https://github.com/petergeoghegan/benchmarksql
+  * @ECI-SGBD ECI-SGBD / BenchmarkSQL-5
+    * @angoca angoca / benchmarksql
+    * @danielrincon-m danielrincon-m / benchmarksql
+  * @pandaLive pandaLive / benchmarksql-2
+  * @qiuyuhang qiuyuhang / benchmarksql
+  * @sarang2dan sarang2dan / benchmarksql
+    * @cpyang cpyang / benchmarksql
+  * @Sunny20180228 Sunny20180228 / benchmarksql
+  * @xiaoxiaoother xiaoxiaoother / benchmarksql
+
+Alternatives:
+
+* https://github.com/yugabyte/tpcc
